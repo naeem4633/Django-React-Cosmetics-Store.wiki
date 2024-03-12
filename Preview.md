@@ -1,8 +1,10 @@
-Main Website + Header Options:
+Main Website + Header Options
+***
 https://github.com/naeem4633/Django-React-Cosmetics-Store/assets/91604353/090761a8-8c57-44cc-bdee-82d19f050fab
 
 
-Cart, wish list and checkout functionality:
+Cart, wish list and checkout functionality
+***
 https://github.com/naeem4633/Django-React-Cosmetics-Store/assets/91604353/e86b62c1-a545-4209-8da1-270644129bff
 
 ***
