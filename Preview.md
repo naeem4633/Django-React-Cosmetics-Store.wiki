@@ -1,5 +1,4 @@
-
-https://github.com/naeem4633/Django-React-Cosmetics-Store/assets/91604353/c4a8f57f-3499-428b-a7e2-2f2478344096
+https://github.com/naeem4633/Django-React-Cosmetics-Store/assets/91604353/e86b62c1-a545-4209-8da1-270644129bff
 
 ***
 https://github.com/naeem4633/Django-React-Cosmetics-Store/assets/91604353/b5feb584-4106-4c9b-a536-0e731c480163
